@@ -30,6 +30,7 @@ Designed and verified a 1x3 network router in Verilog HDL with modular architect
 
 🚁 The Aerial Guardian — UAV Detection & Tracking
 Real-time multi-object detection and tracking pipeline for drone platforms using YOLOv8-Nano at 1920p, achieving 30 FPS on NVIDIA T4. Features Farneback optical flow ego-motion compensation, temporal ID buffering for occlusions, and geo-locked virtual fencing.
+https://github.com/rohanhex/The-Aerial-Guardian-BotLab/releases/tag/v1.0
 
 ⚡ stochastic-HDL
 Experimental project modelling digital logic gates as non-deterministic / stochastic components — exploring probabilistic computation as an alternative to classical deterministic hardware design.
